@@ -210,7 +210,7 @@ private class FormViewModel(private val container: AppContainer,
 
                 is ApiResult.Conflict -> {
                     val message = if (result.message == "Duplicate request" || result.message.isNullOrBlank()) {
-                        "На это время уже есть заявка для данного телефона"
+                        "На это время уже есть заявка для указанного телефона"
                     } else {
                         result.message.orEmpty()
                     }
